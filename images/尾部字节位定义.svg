@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="260" viewBox="0 0 320 260">
+<rect data-name="zcode-bg-plate" x="0" y="0" width="320" height="260" fill="#FFFFFF"/>
+<rect x="10" y="10" width="300" height="170" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="160" y="32" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">Start of transfer</text>
+<rect x="30" y="40" width="260" height="140" fill="#B0E3E6" stroke="#0B8A99"/>
+<text x="160" y="62" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">End of transfer</text>
+<rect x="50" y="70" width="220" height="110" fill="#F5B7B1" stroke="#C0392B"/>
+<text x="160" y="92" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">Toggle</text>
+<rect x="70" y="100" width="180" height="80" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="160" y="122" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">Transfer ID</text>
+<text x="160" y="205" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#000000">Tail byte</text>
+<rect x="10.0" y="215" width="37.5" height="30" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="28.75" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">7</text>
+<rect x="47.5" y="215" width="37.5" height="30" fill="#B0E3E6" stroke="#0B8A99"/>
+<text x="66.25" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">6</text>
+<rect x="85.0" y="215" width="37.5" height="30" fill="#F5B7B1" stroke="#C0392B"/>
+<text x="103.75" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">5</text>
+<rect x="122.5" y="215" width="37.5" height="30" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="141.25" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">4</text>
+<rect x="160.0" y="215" width="37.5" height="30" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="178.75" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">3</text>
+<rect x="197.5" y="215" width="37.5" height="30" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="216.25" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">2</text>
+<rect x="235.0" y="215" width="37.5" height="30" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="253.75" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">1</text>
+<rect x="272.5" y="215" width="37.5" height="30" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="291.25" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">0</text>
+</svg>

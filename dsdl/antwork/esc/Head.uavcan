@@ -1,0 +1,22 @@
+# 通用指令内部协议头（999.Reply 与 1000.Command 共用）
+
+uint16 APP_PROTO_MAGIC = 0xabcd                # 协议魔数
+uint16 SET_STATUS_FREQ_MSG_ID = 0x123B         # 内部消息ID: 设置状态上报频率
+uint16 CTRL_LED_MSG_ID = 0x123D                # 内部消息ID: 航灯控制
+uint16 ENA_ESC_STAT_REP_MSG_ID = 0x123E        # 内部消息ID: 使能状态上报
+uint16 GET_ESC_VER_REQ_MSG_ID = 0x1248         # 内部消息ID: 读取电调固件版本请求
+uint16 GET_ESC_VER_RES_MSG_ID = 0x1249         # 内部消息ID: 读取电调固件版本应答
+uint16 ESC_HW_INFO_GET_REQ_CAN_MSG_ID = 0x125D # 内部消息ID: 获取固件名称请求
+uint16 ESC_HW_INFO_GET_RES_CAN_MSG_ID = 0x125E # 内部消息ID: 获取固件名称响应
+uint16 ESC_UPD_START_REQ_CAN_MSG_ID = 0x125F   # 内部消息ID: 升级开始请求
+uint16 ESC_UPD_START_RES_CAN_MSG_ID = 0x1260   # 内部消息ID: 升级开始响应
+uint16 ESC_UPD_WSTART_REQ_CAN_MSG_ID = 0x1261  # 内部消息ID: 升级擦除扇区请求
+uint16 ESC_UPD_WSTART_RES_CAN_MSG_ID = 0x1262  # 内部消息ID: 升级擦除扇区响应
+uint16 ESC_UPD_WD_REQ_CAN_MSG_ID = 0x1263      # 内部消息ID: 升级写扇区请求
+uint16 ESC_UPD_WD_RES_CAN_MSG_ID = 0x1264      # 内部消息ID: 升级写扇区响应
+uint16 ESC_UPD_END_REQ_CAN_MSG_ID = 0x1265     # 内部消息ID: 升级结束请求
+uint16 ESC_UPD_END_RES_CAN_MSG_ID = 0x1266     # 内部消息ID: 升级结束响应
+
+uint16 magic  # 协议魔数, 固定0xabcd
+uint16 msg_id # 内部消息ID, 取值为上方常量之一
+uint16 len    # 内层消息长度(字节数, 不含本协议头)

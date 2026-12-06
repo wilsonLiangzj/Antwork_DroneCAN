@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="150" viewBox="0 0 1020 150">
+<rect data-name="zcode-bg-plate" x="0" y="0" width="1020" height="150" fill="#FFFFFF"/>
+<text x="530" y="20" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000000">Message frame</text>
+<rect x="0" y="30" width="150" height="28" fill="#F5F5F5" stroke="#999999"/>
+<text x="75" y="49" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">Field name</text>
+<rect x="150" y="30" width="150" height="28" fill="#F8CECC" stroke="#B85450"/>
+<text x="225" y="49" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">Priority</text>
+<rect x="300" y="30" width="480" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="540" y="49" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">Message type ID</text>
+<rect x="780" y="30" width="240" height="28" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="900" y="42" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000000">Service not message</text>
+<text x="900" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">Source node ID</text>
+<rect x="0" y="58" width="150" height="28" fill="#F5F5F5" stroke="#999999"/>
+<text x="75" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">CAN ID bits</text>
+<rect x="150" y="58" width="30" height="28" fill="#F8CECC" stroke="#B85450"/>
+<text x="165" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">28</text>
+<rect x="180" y="58" width="30" height="28" fill="#F8CECC" stroke="#B85450"/>
+<text x="195" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">27</text>
+<rect x="210" y="58" width="30" height="28" fill="#F8CECC" stroke="#B85450"/>
+<text x="225" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">26</text>
+<rect x="240" y="58" width="30" height="28" fill="#F8CECC" stroke="#B85450"/>
+<text x="255" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">25</text>
+<rect x="270" y="58" width="30" height="28" fill="#F8CECC" stroke="#B85450"/>
+<text x="285" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">24</text>
+<rect x="300" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="315" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">23</text>
+<rect x="330" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="345" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">22</text>
+<rect x="360" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="375" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">21</text>
+<rect x="390" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="405" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">20</text>
+<rect x="420" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="435" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">19</text>
+<rect x="450" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="465" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">18</text>
+<rect x="480" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="495" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">17</text>
+<rect x="510" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="525" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">16</text>
+<rect x="540" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="555" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">15</text>
+<rect x="570" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="585" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">14</text>
+<rect x="600" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="615" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">13</text>
+<rect x="630" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="645" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">12</text>
+<rect x="660" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="675" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">11</text>
+<rect x="690" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="705" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">10</text>
+<rect x="720" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="735" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">9</text>
+<rect x="750" y="58" width="30" height="28" fill="#D5E8D4" stroke="#82B366"/>
+<text x="765" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">8</text>
+<rect x="780" y="58" width="30" height="28" fill="#FFF2CC" stroke="#D6B656"/>
+<text x="795" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">7</text>
+<rect x="810" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="825" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">6</text>
+<rect x="840" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="855" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">5</text>
+<rect x="870" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="885" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">4</text>
+<rect x="900" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="915" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">3</text>
+<rect x="930" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="945" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">2</text>
+<rect x="960" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="975" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">1</text>
+<rect x="990" y="58" width="30" height="28" fill="#E1D5E7" stroke="#9673A6"/>
+<text x="1005" y="77" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">0</text>
+<rect x="0" y="86" width="150" height="28" fill="#F5F5F5" stroke="#999999"/>
+<text x="75" y="105" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">Allowed values</text>
+<rect x="150" y="86" width="630" height="28" fill="#FFFFFF" stroke="#999999"/>
+<rect x="780" y="86" width="30" height="28" fill="#FFFFFF" stroke="#999999"/>
+<text x="795" y="105" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">0</text>
+<rect x="810" y="86" width="210" height="28" fill="#FFFFFF" stroke="#999999"/>
+<text x="915" y="105" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">1…127</text>
+<rect x="0" y="114" width="150" height="28" fill="#F5F5F5" stroke="#999999"/>
+<text x="75" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">CAN ID bytes</text>
+<rect x="150" y="114" width="150" height="28" fill="#E6E6E6" stroke="#999999"/>
+<text x="225" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">3</text>
+<rect x="300" y="114" width="240" height="28" fill="#E6E6E6" stroke="#999999"/>
+<text x="420" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">2</text>
+<rect x="540" y="114" width="240" height="28" fill="#E6E6E6" stroke="#999999"/>
+<text x="660" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">1</text>
+<rect x="780" y="114" width="240" height="28" fill="#E6E6E6" stroke="#999999"/>
+<text x="900" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000">0</text>
+</svg>

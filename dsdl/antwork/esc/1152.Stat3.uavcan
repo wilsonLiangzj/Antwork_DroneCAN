@@ -1,0 +1,5 @@
+int16 alg_err    # 报错
+int16 alg_warn   # 警告
+int16 vdq0_duty  # d-q 轴电压的标幺值（调制比）. d 轴分量，沿转子磁场方向的那部分. 量纲为【-1000 - 1000】
+uint8  param     # 保留位，暂时无用.后续如有新的状态需求可在此填充
+uint8  tail      # 尾字节
