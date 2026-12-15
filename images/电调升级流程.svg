@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 电调升级流程（时序图）。内容按 T-Motor《电调 CAN 升级协议说明》V1.0.1 第 3 页“2. 升级流程”重画。 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1090" viewBox="0 0 1100 1090">
+<!-- 电调升级流程（时序图）。内容按 T-Motor《电调 CAN 升级协议说明》V1.0.1 第 3 页“2. 升级流程”重画；比原图多说明两点：各响应返回值 0/-1 的含义、升级结束时电调的完整性校验。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1126" viewBox="0 0 1100 1126">
 <defs>
 <marker id="arrow-request" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto">
 <path d="M0,0 L10,5 L0,10 z" fill="#283593"/>
@@ -15,7 +15,7 @@
 <path d="M0,0 L10,5 L0,10 z" fill="#424242"/>
 </marker>
 </defs>
-<rect data-name="zcode-bg-plate" x="0" y="0" width="1100" height="1090" fill="#FFFFFF"/>
+<rect data-name="zcode-bg-plate" x="0" y="0" width="1100" height="1126" fill="#FFFFFF"/>
 
 <!-- 标题与图例 -->
 <text x="550" y="26" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#000000">电调升级流程</text>
@@ -28,12 +28,12 @@
 <text x="120" y="110" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">CLIENT</text>
 <rect x="760" y="92" width="80" height="26" fill="#F5F5F5" stroke="#616161"/>
 <text x="800" y="110" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">ESC</text>
-<line x1="120" y1="118" x2="120" y2="1042" stroke="#9E9E9E" stroke-dasharray="6 5"/>
-<line x1="800" y1="118" x2="800" y2="1042" stroke="#9E9E9E" stroke-dasharray="6 5"/>
-<rect x="80" y="1042" width="80" height="26" fill="#F5F5F5" stroke="#616161"/>
-<text x="120" y="1060" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">CLIENT</text>
-<rect x="760" y="1042" width="80" height="26" fill="#F5F5F5" stroke="#616161"/>
-<text x="800" y="1060" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">ESC</text>
+<line x1="120" y1="118" x2="120" y2="1078" stroke="#9E9E9E" stroke-dasharray="6 5"/>
+<line x1="800" y1="118" x2="800" y2="1078" stroke="#9E9E9E" stroke-dasharray="6 5"/>
+<rect x="80" y="1078" width="80" height="26" fill="#F5F5F5" stroke="#616161"/>
+<text x="120" y="1096" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">CLIENT</text>
+<rect x="760" y="1078" width="80" height="26" fill="#F5F5F5" stroke="#616161"/>
+<text x="800" y="1096" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">ESC</text>
 
 <!-- 1. 选择文件 -->
 <path d="M120,150 h36 v9 h-36" fill="none" stroke="#424242" stroke-width="2" marker-end="url(#arrow-local)"/>
@@ -51,7 +51,7 @@
 <line x1="120" y1="298" x2="800" y2="298" stroke="#283593" stroke-width="2" marker-end="url(#arrow-request)"/>
 <text x="460" y="291" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级开始请求消息</text>
 <line x1="800" y1="334" x2="120" y2="334" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-reply)"/>
-<text x="460" y="327" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级开始响应消息：如果消息中的返回值不是0（成功），则报错，终止升级流程</text>
+<text x="460" y="327" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级开始响应消息：如果消息中的返回值为0，表示成功，为-1，表示失败；失败则报错，终止升级流程</text>
 <path d="M800,368 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
 <text x="846" y="376" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">将升级标志写入铁电存储器</text>
 <path d="M800,402 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
@@ -68,7 +68,7 @@
 <path d="M800,568 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
 <text x="846" y="576" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">擦除APP程序存储的FLASH扇区</text>
 <line x1="800" y1="608" x2="120" y2="608" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-reply)"/>
-<text x="460" y="601" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级擦除响应消息：如果消息中的返回值不是0（成功），则报错，终止升级流程</text>
+<text x="460" y="601" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级擦除响应消息：如果消息中的返回值为0，表示成功，为-1，表示失败；失败则报错，终止升级流程</text>
 
 <!-- 5. 升级写（循环） -->
 <rect x="16" y="634" width="1068" height="172" fill="none" stroke="#000000" stroke-width="1.5"/>
@@ -81,19 +81,21 @@
 <path d="M800,748 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
 <text x="846" y="756" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">顺序写APP程序存储的FLASH扇区</text>
 <line x1="800" y1="788" x2="120" y2="788" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-reply)"/>
-<text x="460" y="781" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级写响应消息：如果消息中的返回值不是0（成功），则报错，终止升级流程</text>
+<text x="460" y="781" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级写响应消息：如果消息中的返回值为0，表示成功，为-1，表示失败；失败则报错，终止升级流程</text>
 
 <!-- 6. 升级结束 -->
 <line x1="120" y1="840" x2="800" y2="840" stroke="#283593" stroke-width="2" marker-end="url(#arrow-request)"/>
 <text x="460" y="833" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级结束请求消息</text>
-<line x1="800" y1="876" x2="120" y2="876" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-reply)"/>
-<text x="460" y="869" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级结束响应消息：如果消息中的返回值不是0（成功），则报错，终止升级流程</text>
-<path d="M800,912 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
-<text x="846" y="920" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">清除升级标志并写入铁电存储器</text>
-<path d="M800,946 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
-<text x="846" y="954" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">关闭中断并等待1秒</text>
-<path d="M800,980 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
-<text x="846" y="988" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">跳转到APP程序</text>
-<path d="M120,1020 h36 v9 h-36" fill="none" stroke="#424242" stroke-width="2" marker-end="url(#arrow-local)"/>
-<text x="130" y="1015" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">提示升级成功</text>
+<path d="M800,872 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
+<text x="846" y="880" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">对接收到的固件数据做完整性校验</text>
+<line x1="800" y1="912" x2="120" y2="912" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-reply)"/>
+<text x="460" y="905" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000">升级结束响应消息：如果消息中的返回值为0，表示成功，为-1，表示失败；失败则报错，终止升级流程</text>
+<path d="M800,948 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
+<text x="846" y="956" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">清除升级标志并写入铁电存储器</text>
+<path d="M800,982 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
+<text x="846" y="990" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">关闭中断并等待1秒</text>
+<path d="M800,1016 h36 v9 h-36" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-self)"/>
+<text x="846" y="1024" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">跳转到APP程序</text>
+<path d="M120,1056 h36 v9 h-36" fill="none" stroke="#424242" stroke-width="2" marker-end="url(#arrow-local)"/>
+<text x="130" y="1051" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">提示升级成功</text>
 </svg>

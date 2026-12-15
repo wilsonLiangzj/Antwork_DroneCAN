@@ -2,4 +2,3 @@ int16 temp_mos   # 电调-MOS温度. 单位：0.1 ℃
 int16 temp_board # 电调-主板(芯片)温度. 单位：0.1 ℃
 int16 temp_motor # 电调-电机温度. 单位：0.1 ℃
 int8  param      # 保留位，暂时无用.后续如有新的状态需求可在此填充
-uint8 tail       # 尾字节
